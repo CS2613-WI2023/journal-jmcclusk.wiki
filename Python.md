@@ -7,5 +7,5 @@ blah blah
 ## Supported Paradigms 
 blah blah 
 
-## Under-the-hood
+## Under the hood
 blah blah
