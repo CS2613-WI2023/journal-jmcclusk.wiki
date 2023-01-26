@@ -14,5 +14,4 @@ Part of the reason that Python is so commonly used today is its versatility and 
 | Pros | Cons |
 | ---- | ---- |
 | Very easy to learn for both beginners and experienced programmers | Its own documentation is much harder to read than other languages |
-| Dynamic typing allows for faster and easier programming | Using indentation to indicate blocks of code can become confusing when 
-working with large programs     |
+| Dynamic typing allows for faster and easier programming | Using indentation to indicate blocks of code can become confusing when working with large programs |
