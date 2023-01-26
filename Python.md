@@ -11,4 +11,5 @@ In terms of Pythons supported paradigms, it is built off of the building blocks 
 Part of the reason that Python is so commonly used today is its versatility and functionality. It is capable of being used for both scripting and programming and is very good at interfacing with other languages. Memory in Python is managed by utilizing a private heap that contains all Python objects and data structures, the management of which is managed internally. This means however that python does not directly access memory, and instead it uses the ctype module to access it instead.
 
 ## Pros v.s Cons :thumbsup: :thumbsdown:
-| Pros | Cons|
+| Pros | Cons |
+| ---- | ---- |
