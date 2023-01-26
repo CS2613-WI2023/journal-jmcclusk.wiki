@@ -1,13 +1,14 @@
 ## Data Structures and Libraries  :blue_book:
-Python has access to all the major data structures that one would expect of a modern programming language. Making use of arrays, lists, dictionaries 
+Python has access to all the major data structures that one would expect of a modern programming language. Making use of arrays, lists, dictionaries and many more is much easier in Python if you were to compare it to a language such as C or Java for many of these options. Since Python is a very popular language used for not only software development but scripting as well, there are a plethora of libraries that introduce additional functionality to choose from. In our assignment I made use of the CSV library, which is as easy to import as typing "import csv". If I were doing this in Java instead, I would have to go find a third party CSV library as there is not one that is natively supported. For example, the import statement for OpenCSV looks like "import au.com.bytecode.opencsv.CSVReader;" in Java, so the Python version cuts down the amount of typing and effort by a substantial amount.
 
 ## Syntax and Semantics  :pencil2:
-blah blah
+One of the best parts of learning to code in Python for this chapter of the course has been just how easy it is to pick up on the syntax and semantics of the language. If you have any kind of background in another object oriented language you will be quite familiar with how the syntax of Python works. A few differences from a language like C or Java is that it uses commas instead of '+' signs to add additional arguments to things like print statements, the method signature is quite simple using the 'def' keyword, and you don't need a big statement to indicate the 'main' section of your program since you can just type 'main():'. One of the major differences is that Python uses indentation as opposed to ending lines of code in a semi-colon like Java or C does. Overall the syntax and semantics of Python were very intuitive to learn, and I found that it has the most natural form of any language I have coded in thus far.
 
 ## Supported Paradigms  :computer:
-blah blah 
+In terms of Pythons supported paradigms, it is built off of the building blocks of C. Due to its nature then, it is an object oriented language that also supports functional programming. One of the major differences between Python and C or Java is that you don't have to declare typing when creating variables. It is smart enough to guess the typing based on the variable assignments and to change them if it gets reassigned later on in the program. It also uses pass by reference values, meaning  that any assignment of a variable copies the reference value, which is something I learned on this assignment and is the opposite to Java. Like Java, it support polymorphism and inheritance between classes and subclasses.
 
 ## Under the hood  :car:
-blah blah
+Part of the reason that Python is so commonly used today is its versatility and functionality. It is capable of being used for both scripting and programming and is very good at interfacing with other languages. Memory in Python is managed by utilizing a private heap that contains all Python objects and data structures, the management of which is managed internally. This means however that python does not directly access memory, and instead it uses the ctype module to access it instead.
 
 ## Pros v.s Cons :thumbsup: :thumbsdown:
+| Pros | Cons|
