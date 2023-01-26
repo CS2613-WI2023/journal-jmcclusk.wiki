@@ -15,3 +15,5 @@ Part of the reason that Python is so commonly used today is its versatility and 
 | ---- | ---- |
 | Very easy to learn for both beginners and experienced programmers | Its own documentation is much harder to read than other languages |
 | Dynamic typing allows for faster and easier programming | Using indentation to indicate blocks of code can become confusing when working with large programs |
+| Can be used for programming and scripting | Can have a very slow run time for certain processes and algorithms |
+| Can be used for functional and object oriented programming | Not very memory efficient |
