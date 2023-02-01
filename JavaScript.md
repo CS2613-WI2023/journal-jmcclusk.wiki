@@ -4,8 +4,10 @@
     `$ node Program.js`
 
 * The data structures within JavaScript mirror those available in Java itself, so the user has access to Stacks, Linked Lists, Arrays, Trees, etc. Let's look at a traditional array:
+
     In Java an array of names might be declared like so:
     `String[] names = {"Quincey", "Pat", "Etienne", "Psi", "Gwendolyn"}`
+
     In JS however, since variables don't get typed on creation, it would look like:
     `var names = ["Quincey", "Pat", "Etienne", "Psi", "Gwendolyn"]`
 
