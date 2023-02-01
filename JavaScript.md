@@ -9,9 +9,14 @@
 
     `String[] names = {"Quincey", "Pat", "Etienne", "Psi", "Gwendolyn"}`
 
-    In JS however, since variables don't get typed on creation, it would look like:
+    In JS however, it would look like:
 
     `var names = ["Quincey", "Pat", "Etienne", "Psi", "Gwendolyn"]`
+
+  Clearly there are a few differences, firstly you might notice that we don't declare "String" in front of our variable. JavaScript is a dynamically typed language so we don't need to specify "String" before our variable. Speaking of variables, in JS there are three different kinds of variables, one of which is being used above. We can instantiate a variable using the "var", "const" and "let" keywords, and while these all allow us to create a variable, they do differ from each other in a few key ways. 
+
+| var | const | let |
+| Variable scope is limited to the function the variable is declared in | Scope is limited to the block the variable is declared in | Scope is limited to the block the variable is declared in |
 
 ## Syntax and Semantics  :pencil2:
 
