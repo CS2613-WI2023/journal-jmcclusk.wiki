@@ -1,6 +1,6 @@
 ## Data Structures and Libraries  :blue_book:
-JavaScript (JS) is a tool that is used for a wide variety of applications, and as such it had a great deal of available data structures and libraries. As for libraries, JS is a tool commonly used for web/front end development and therefore has many libraries that aid in the creation of such tools. For our assignment we used NodeJS which is used as an open-source, cross platform JavaScript run time environment that allows us to run applications outside of a browser environment.\
-`code: goesHere`
+JavaScript (JS) is a tool that is used for a wide variety of applications, and as such it had a great deal of available data structures and libraries. As for libraries, JS is a tool commonly used for web/front end development and therefore has many libraries that aid in the creation of such tools. For our assignment we used NodeJS which is used as an open-source, cross platform JavaScript run time environment that allows us to run applications outside of a browser environment. In order to use this tool, we run our programs from the terminal using the following syntax:\
+`Node Program.js`
 
 ## Syntax and Semantics  :pencil2:
 
