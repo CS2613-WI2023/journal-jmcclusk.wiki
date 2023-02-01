@@ -18,6 +18,9 @@
 | var | const | let |
 | ---- | ---- | ---- |
 | Variable scope is limited to the function the variable is declared in | Scope is limited to the block the variable is declared in | Scope is limited to the block the variable is declared in |
+| Can be reassigned | Can be reassigned | Cannot be reassigned |
+| Can be redeclared | Cannot be redeclared | Cannot be redeclared | 
+
 
 ## Syntax and Semantics  :pencil2:
 
