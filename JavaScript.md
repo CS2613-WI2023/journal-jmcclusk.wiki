@@ -28,7 +28,7 @@
 
 
 ## Under the hood  :car:
-
+Given the name it is probably fairly obvious that JS is indeed a scripting language built off of the back of Java. Given this, it is also capable of programming though in my experience with it, if all you wanted to do was program I would pick a different language. Given it's built off of Java, it also treats memory the same way. JS automatically allocates memory that is needed, uses it during the execution, and then releases it when it is no longer required. 
 
 ## Pros v.s Cons :thumbsup: :thumbsdown:
 | Pros | Cons |
