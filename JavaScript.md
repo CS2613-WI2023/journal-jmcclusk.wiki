@@ -23,7 +23,8 @@
 
 
 ## Syntax and Semantics  :pencil2:
-The syntax of JS somewhat resembles a mix of Python and Java 
+The syntax of JS somewhat resembles a mix of Python and Java, where most variables don't need to be explicitly declared, but in some cases need to be. Here is a quick example of an object class, and it being used in a short driver.
+
 
 ## Supported Paradigms  :computer:
 
