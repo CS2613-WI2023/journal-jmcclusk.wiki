@@ -46,8 +46,11 @@ class Saddle{
 let saddle = new Saddle("Leather", 50, 25);
 console.log("Saddle material: " + saddle.getMaterial());
 console.log("Saddle width: " + saddle.getWidth())
-console.log("Saddle cost: " + saddle.getCost());
-
+console.log("Saddle cost: $" + saddle.getCost());
+________________________________________________________
+Leather
+50
+$25
 ```
 
 ## Supported Paradigms  :computer:
