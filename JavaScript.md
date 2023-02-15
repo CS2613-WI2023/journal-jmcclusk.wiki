@@ -54,7 +54,36 @@ $25
 ```
 There are quite a few things that we can observe from this short piece of code. Firstly, we can see that in the constructor the instance variables don't need to be typed, and will take on the type of its input. Second, we may observe that unlike in Java, we need not but a semi-colon at the end of our lines, and that it is instead indent oriented. If it makes it more readable for you, then you can use semi-colons with no issues. We can also see that how we print to the console is done using ``` console.log("String to print") ```, instead of ```System.out.println("Something to print")``` like Java uses. Concatenation of outputs is done using the ```+``` operator, and JS also supports use of logical operations such as ```&, ||, !=```. Within our functions for the Saddle class, another observation we can make is that we do not have to specify what the function is returning, whereas in Java this would be necessary. This looseness with requirements in JS allows the programmer to be faster and more flexible with their programming, but does allow for the possibility of errors that might otherwise be avoided in a stricter environment, as well it can be harder to debug.
 
+
 ## Supported Paradigms  :computer:
+- How have the basic building blocks been abstracted? 
+
+- Does the language support object-oriented, functional, logical and/or procedural programming? 
+In its current iteration, JS supports object-oriented, functional and procedural programming by default. With the inclusion of the LogicJS library, it can also be used to support logical programming as well. 
+
+- Can you be declarative, or imperative? 
+JS can be used for both declarative and imperative programming, since you can be explicit as to the requirements for a function, or abstract them away and focus on the result. Here's an example showing the difference between the two, cited from ```https://www.linkedin.com/pulse/imperative-vs-declarative-programming-javascript-yehuda-margolis```.
+
+```
+//Imperative
+const doubleMapImperative = numbers =:> {
+    const doubled = [];
+    for (let i = 0; i < numbers.length; i++){
+        doubled.push(numbers[i] * 2);
+    }
+    return doubled;
+};
+
+//Declarative
+const doubleMapDeclarative = numbers => numbers.map(n => n * 2);
+
+```
+- Does it pass by value or by pointer/reference? 
+
+- Can you use dynamic typing or just static typing, does it even have types? 
+
+- Does the language support polymorphism or inheritance or some similar concepts, what about multiple inheritance?
+
 
 
 ## Under the hood  :car:
