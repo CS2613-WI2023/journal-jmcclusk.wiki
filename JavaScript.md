@@ -25,6 +25,30 @@
 ## Syntax and Semantics  :pencil2:
 The syntax of JS somewhat resembles a mix of Python and Java, where most variables don't need to be explicitly declared, but in some cases need to be. Here is a quick example of an object class, and it being used in a short driver.
 
+```
+class Saddle{
+    constructor(material,width,costToRent){
+        this.material = material;
+        this.width = width;
+        this.costToRent = costToRent;
+    }
+    getMaterial(){
+        return this.material;
+    }
+    getWidth(){
+        return this.width;
+    }
+    getCost(){
+        return this.costToRent;
+    }
+}
+
+let saddle = new Saddle("Leather", 50, 25);
+console.log("Saddle material: " + saddle.getMaterial());
+console.log("Saddle width: " + saddle.getWidth())
+console.log("Saddle cost: " + saddle.getCost());
+
+```
 
 ## Supported Paradigms  :computer:
 
