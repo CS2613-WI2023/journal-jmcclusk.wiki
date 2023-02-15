@@ -23,6 +23,7 @@
 
 
 ## Syntax and Semantics  :pencil2:
+The syntax of JS somewhat resembles a mix of Python and Java 
 
 ## Supported Paradigms  :computer:
 
