@@ -52,7 +52,7 @@ Leather
 50
 $25
 ```
-
+There are quite a few things that we can observe from this short piece of code. Firstly, we can see that in the constructor the instance variables don't need to be typed, and will take on the type of its input. Second, we may observe that unlike in Java, we need not but a semi-colon at the end of our lines, and that it is instead indent oriented. If it makes it more readable for you, then you can use semi-colons with no issues. We can also see that how we print to the console is done using ``` console.log("String to print") ```, instead of ```System.out.println("Something to print")``` like Java uses.
 ## Supported Paradigms  :computer:
 
 
