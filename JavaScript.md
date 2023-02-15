@@ -62,7 +62,7 @@ There are quite a few things that we can observe from this short piece of code. 
 In its current iteration, JS supports object-oriented, functional and procedural programming by default. With the inclusion of the LogicJS library, it can also be used to support logical programming as well. 
 
 - Can you be declarative, or imperative? 
-JS can be used for both declarative and imperative programming, since you can be explicit as to the requirements for a function, or abstract them away and focus on the result. Here's an example showing the difference between the two, cited from ```https://www.linkedin.com/pulse/imperative-vs-declarative-programming-javascript-yehuda-margolis```.
+JS can be used for both declarative and imperative programming, since you can be explicit as to the requirements for a function, or abstract them away and focus on the result. Here's an example showing the difference between the two, cited from [[https://www.linkedin.com/pulse/imperative-vs-declarative-programming-javascript-yehuda-margolis]].
 
 ```
 //Imperative
