@@ -56,13 +56,8 @@ There are quite a few things that we can observe from this short piece of code. 
 
 
 ## Supported Paradigms  :computer:
-- How have the basic building blocks been abstracted? 
 
-- Does the language support object-oriented, functional, logical and/or procedural programming? 
-In its current iteration, JS supports object-oriented, functional and procedural programming by default. With the inclusion of the LogicJS library, it can also be used to support logical programming as well. 
-
-- Can you be declarative, or imperative? 
-JS can be used for both declarative and imperative programming, since you can be explicit as to the requirements for a function, or abstract them away and focus on the result. Here's an example showing the difference between the two, cited from [[https://www.linkedin.com/pulse/imperative-vs-declarative-programming-javascript-yehuda-margolis]].
+In its current iteration, JS supports object-oriented, functional and procedural programming by default. With the inclusion of the LogicJS library, it can also be used to support logical programming as well. JS can also be used for both declarative and imperative programming, since you can be explicit as to the requirements for a function, or abstract them away and focus on the result. Here's an example showing the difference between the two, cited from [[https://www.linkedin.com/pulse/imperative-vs-declarative-programming-javascript-yehuda-margolis]].
 
 ```
 //Imperative
@@ -78,9 +73,36 @@ const doubleMapImperative = numbers =:> {
 const doubleMapDeclarative = numbers => numbers.map(n => n * 2);
 
 ```
-- Does it pass by value or by pointer/reference? 
 
-- Can you use dynamic typing or just static typing, does it even have types? 
+JS as a programming language is pass by value for variables and pass by reference for objects, and it uses both dynamic and static typing, should the programmer wish to specify. It also support inheritance, but not multiple inheritance. In the following example, some of these paradigms are demonstrated.
+```
+function mult(x,y){
+    return x*y;
+}
+
+let x = 2;
+let y = 5;
+console.log(mult(x,y))
+______________________
+Outputs:
+10
+```
+```
+function modify(x){
+    x += 10
+    console.log("Inside function x = " + x)
+}
+
+x = 5
+console.log(x)
+modify(x)
+console.log(x)
+______________
+Outputs:
+5
+Inside function x = 15
+5
+```
 
 - Does the language support polymorphism or inheritance or some similar concepts, what about multiple inheritance?
 
