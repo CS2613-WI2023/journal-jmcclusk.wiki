@@ -10,4 +10,4 @@
 _________________________________
 Output: 11
 ```
-We can also observe that instead of typical programming languages, mathematical operators in racket are quite different. Where most modern languages would have the user input something like `x = 4 / 3` to denote `x equals 4 divided by three`, in Racket it looks like this: `(set! (x (/ 4 3)))`. It addresses logical operators the same way, where it uses `(> x 5)` to state: `if x is greater than 5`. Another observation we can make about the above code is that there is no 'main' body in Racket. Instead, we can issue statements wherever we want to. 
+* We can also observe that instead of typical programming languages, mathematical operators in racket are quite different. Where most modern languages would have the user input something like `x = 4 / 3` to denote `x equals 4 divided by three`, in Racket it looks like this: `(set! (x (/ 4 3)))`. It addresses logical operators the same way, where it uses `(> x 5)` to state: `if x is greater than 5`. Another observation we can make about the above code is that there is no 'main' body in Racket. Instead, we can issue statements wherever we want to. 
