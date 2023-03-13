@@ -10,3 +10,4 @@
 _________________________________
 Output: 11
 ```
+We can also observe that instead of typical programming languages, mathematical operators in racket are quite different. Where most modern languages would have the user input something like `x = 4 / 3` to denote `x equals 4 divided by three`, in Racket it looks like this: `(set! (x (/ 4 3)()`. 
