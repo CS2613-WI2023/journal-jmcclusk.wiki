@@ -7,4 +7,6 @@
 
 (define ex_list (list 4 23 13 4))
 (SUM ex_list)
+_________________________________
+Output: 11
 ```
