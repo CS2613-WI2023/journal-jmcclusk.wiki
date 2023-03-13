@@ -2,8 +2,8 @@
 * In Racket when we define functions or variables, we have to use brackets around these statements. The program is going to look like a series of these statements that will define the program, followed by more bracketed statements underneath that will call these functions. It's easiest to visualize this so let's look at the following example:
 
 `;AVG function: returns average of a list`
-(define (AVG lst)
-    (/(SUM lst)(length lst)))
+`(define (AVG lst)`
+    `(/(SUM lst)(length lst)))`
 
-(define ex_list (list 4 23 13 4))
-(SUM ex_list)`
+`(define ex_list (list 4 23 13 4))`
+`(SUM ex_list)`
