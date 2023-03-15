@@ -38,11 +38,18 @@ Output: 11
 
 (define lst2 (list 4 5 6))
 (append_value_to_list lst lst2)
+
+
+(define (append_no_arg)
+  (append lst 99))
+
+(append_no_arg)
 ____________________________
 Output: 
 '(5 4 3 2 1)
 '(1 2 3 . 4)
 '(1 2 3 4 5 6)
+'(1 2 3 . 99)
 ```
 
-* For the first function in the above code, we see that a function called `reverse_list` that takes in a list and reverses it. To accomplish this, checks if the list is null, and if it is not it appends the first value in the list to the tail end of the rest of the list (not including the first value). In order to instantiate the list we can call the function with `'(some numbers)` in order to pass in a list. For the second function, we append a value to the end of a list by defining a list variable and calling the `append` function. The output here probably isn't what we might expect since it appends a `.` as well as the value that we pass into the function. This is what happens when you try to append something that is not a list to a list in Racket, and as we can see in the last function call, when we append two lists together it doesn't contain the `.`.
+* For the first function in the above code, we see that a function called `reverse_list` that takes in a list and reverses it. To accomplish this, checks if the list is null, and if it is not it appends the first value in the list to the tail end of the rest of the list (not including the first value). In order to instantiate the list we can call the function with `'(some numbers)` in order to pass in a list. For the second function, we append a value to the end of a list by defining a list variable and calling the `append` function. The output here probably isn't what we might expect since it appends a `.` as well as the value that we pass into the function. This is what happens when you try to append something that is not a list to a list in Racket, and as we can see in the third function call, when we append two lists together it doesn't contain the `.`. For the fourth function call we see it call `append_no_arg` where the function doesn't take in an argument at all. Here, it uses the same `lst` that we used earlier even though we didn't pass it into the function. However, it still appends the value `99` to `lst` regardless. From this we can tell that Racket doesn't really use scope in the same way that normal programming languages do. 
