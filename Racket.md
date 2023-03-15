@@ -58,32 +58,36 @@ Output:
 * While Racket does support procedural, functional and logical programming, that is in fact the only thing that it truly supports. It cannot be used for object oriented programming, and attempting to push the limits of what Racket can do for modern programming is a monumental task. Instead, Racket is primarily used for its fantastic macro support, and the fact that Racket is a language made for creating programming languages. To answer the question of "Is Racket pass by value or reference?" let's look at some code again:
 
 ```
+(define (setList)
+  (set! lst3(append lst3( list 98))))
+
+(define (append_no_arg)
+  (append lst 99))
+
+(define lst3 (list 7 8 9))
 (define lst (list 1 2 3))
-(append_value_to_list lst 4)
 
-(define lst2 (list 4 5 6))
-(append_value_to_list lst lst2)
-
-(println lst)
 (append_no_arg)
 (println lst)
 
-(define (setList)
-  (set! lst3(append lst3( list 98)))
-  )
-
-(define lst3 (list 7 8 9))
 (setList)
 (println lst3)
-_______________________________
+______________
 Output:
-'(1 2 3 . 4)
-'(1 2 3 4 5 6)
-'(1 2 3)
 '(1 2 3 . 99)
 '(1 2 3)
 '(7 8 9 98)
-
 ```
 
-* Here, we reuse some of the previous functions to see that though we do not have to pass the argument in, when we call the function it actually doesn't change the value of `lst` at all. 
+* Here, we reuse some of the previous functions. We can observe that the `append_no_arg` function uses `append` on the list called `lst` and adds 99 to it. When we print it however we see that it's missing the `. 99`, so what happened? Racket functions appear to be pass by value then given our observation that the `lst` variable doesn't get changed outside of the `append_no_arg` function. However, in the `setList` function we see the use of the `set!` function which actually does alter `lst3`. 
+
+## Under the Hood :sob:
+* Paragraph
+
+## Pros v.s Cons :thumbsup: :thumbsdown:
+| Pros | Cons |
+| ---- | ---- |
+| You can write working code in very few lines | Its own documentation is hard to read and lacks good examples |
+| Dynamic typing allows for faster and easier programming | It's method signatures are very odd  |
+| Is very spatially efficient for running algorithms | Is very slow for algorithms compared to other languages |
+| Can be used for functional and logical programming | Has no object oriented use cases |
