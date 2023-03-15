@@ -17,3 +17,32 @@ Output: 11
 ```
 
 * It addresses logical operators the same way, where it uses `(> x 5)` to state: `if x is greater than 5`. Another observation we can make about the above code is that there is no 'main' body in Racket, instead, we can issue statements wherever we want to. 
+
+
+## Racket Data Structures and Libraries :sob:
+* For it's data structures, racket does not support many common structures such as linked lists, arrays or array-lists by default, though it can support arrays with `math/arrays` library. In our assignment, we primarily made use of lists in Racket, although even those are somewhat different than what one might expect. Here is a sample bit of code utilizing a list in Racket:
+```
+(define (reverse_list lst)
+  [if (null? lst) null
+      [append (reverse_list (rest lst))(list [first lst])]])
+
+(reverse_list '(1 2 3 4 5))
+
+(define (append_value_to_list lst val)
+  (append lst val)
+  )
+
+(define lst (list 1 2 3))
+(append_value_to_list lst 4)
+
+
+(define lst2 (list 4 5 6))
+(append_value_to_list lst lst2)
+____________________________
+Output: 
+'(5 4 3 2 1)
+'(1 2 3 . 4)
+'(1 2 3 4 5 6)
+```
+
+* For the first function in the above code, we see that a function called `reverse_list` that takes in a list and reverses it. To accomplish this, checks if the list is null, and if it is not it appends the first value in the list to the tail end of the rest of the list (not including the first value). In order to instantiate the list we can call the function with `'(some numbers)` in order to pass in a list. For the second function, we append a value to the end of a list by defining a list variable and calling the `append` function. The output here probably isn't what we might expect since it appends a `.` as well as the value that we pass into the function. This is what happens when you try to append something that is not a list to a list in Racket, and as we can see in the last function call, when we append two lists together it doesn't contain the `.`.
