@@ -82,7 +82,7 @@ Output:
 * Here, we reuse some of the previous functions. We can observe that the `append_no_arg` function uses `append` on the list called `lst` and adds 99 to it. When we print it however we see that it's missing the `. 99`, so what happened? Racket functions appear to be pass by value then given our observation that the `lst` variable doesn't get changed outside of the `append_no_arg` function. However, in the `setList` function we see the use of the `set!` function which actually does alter `lst3`. 
 
 ## Under the Hood :sob:
-* Paragraph
+* Racket supports both scripting and memory access, which helps to make it a very versatile language. For memory access it supports the use of the `malloc` function as well as allocation functions provided by the garbage collector. Racket files can be turned into executable scripts on Unix and Mac OS, however for Windows a compatibility layer such as Cygwin supports the same kind of scripts, or scripts can be implemented as batch files. In a Unix environment a Racket file can be turned into an executable script using the shell’s #! convention. Being that Racket was intended to be used for the creation of programming languages, it supports a wide range of integration options as well. 
 
 ## Pros v.s Cons :thumbsup: :thumbsdown:
 | Pros | Cons |
