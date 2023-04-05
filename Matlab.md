@@ -25,6 +25,7 @@ Matlab being the language that it is is clearly focused on functional and logica
 
 ## Under the hood  :car:
 
+While Matlab doesn't provide much in the way of memory management tactics, they are very transparent about how memory allocation works in their software. For example, when you create a matrix A, and then make a copy of it B using ```B=A```, Matlab doesn't yet allocate a new matrix block of memory and instead stores a reference to A. It only allocates the new block of memory if one or the other is altered in some way, thus potentially saving space. When you initially assign a matrix to a variable, MATLAB allocates a contiguous block of memory and stores the array data in that block. More information can be found [here](https://www.mathworks.com/help/matlab/matlab_prog/memory-allocation.html)
 
 ## Pros v.s Cons :thumbsup: :thumbsdown:
 | Pros | Cons |
