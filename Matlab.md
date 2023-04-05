@@ -29,4 +29,5 @@ Matlab being the language that it is is clearly focused on functional and logica
 ## Pros v.s Cons :thumbsup: :thumbsdown:
 | Pros | Cons |
 | ---- | ---- |
-| Very easy to learn for both beginners and experienced programmers | Its own documentation is much harder to read than other languages |
+| Very easy to learn for both beginners and experienced programmers | Paid for premium licenses |
+| Has fantastic documentation and historical precedent| Doesn't support many common data structures |
