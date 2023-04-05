@@ -31,3 +31,4 @@ Matlab being the language that it is is clearly focused on functional and logica
 | ---- | ---- |
 | Very easy to learn for both beginners and experienced programmers | Paid for premium licenses |
 | Has fantastic documentation and historical precedent| Doesn't support many common data structures |
+| Very quick to prototype algorithms | Not a very efficient language |
