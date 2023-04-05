@@ -21,6 +21,7 @@ We can also see that for this variable, it's printing as a number since the 5 is
 
 ## Supported Paradigms  :computer:
 
+Matlab being the language that it is is clearly focused on functional and logical programming, although it is capable of supporting procedural and object oriented programming with a bit of work. Matlab is also pass by value always, more information can be found [here](https://www.mathworks.com/help/matlab/matlab_prog/avoid-unnecessary-copies-of-data.html) to avoid unnecessary copies of data which can come up in the pass by value instance.
 
 ## Under the hood  :car:
 
